@@ -1,0 +1,326 @@
+Line 1: Error-> #
+Line 1: Identifier-> include
+Line 1: operator-> <
+Line 1: Identifier-> stdio
+Line 1: Error-> .
+Line 1: Identifier-> h
+Line 1: operator-> >
+Line 2:Keywords->ginti
+Line 2:Keywords->mukh
+Line 2: punctuation-> (
+Line 2: punctuation-> )
+Line 2: punctuation-> {
+Line 3:Keywords->ginti
+Line 3: Identifier-> num
+Line 3: punctuation-> [
+Line 3: Number-> 5
+Line 3: punctuation-> ]
+Line 3: operator-> =
+Line 3: punctuation-> {
+Line 3: Number-> 5
+Line 3: punctuation-> ,
+Line 3: Number-> 10
+Line 3: punctuation-> ,
+Line 3: Number-> 15
+Line 3: punctuation-> ,
+Line 3: Number-> 20
+Line 3: punctuation-> ,
+Line 3: Number-> 25
+Line 3: punctuation-> }
+Line 3: punctuation-> ;
+Line 4:Keywords->ginti
+Line 4: Identifier-> sum
+Line 4: operator-> =
+Line 4: Number-> 0
+Line 4: punctuation-> ,
+Line 4: Identifier-> max
+Line 4: operator-> =
+Line 4: Identifier-> num
+Line 4: punctuation-> [
+Line 4: Number-> 0
+Line 4: punctuation-> ]
+Line 4: punctuation-> ,
+Line 4: Identifier-> min
+Line 4: operator-> =
+Line 4: Identifier-> num
+Line 4: punctuation-> [
+Line 4: Number-> 0
+Line 4: punctuation-> ]
+Line 4: punctuation-> ,
+Line 4: Identifier-> i
+Line 4: punctuation-> ,
+Line 4: Identifier-> count
+Line 4: operator-> =
+Line 4: Number-> 0
+Line 4: punctuation-> ,
+Line 4:Keywords->jhanda
+Line 4: operator-> =
+Line 4:Keywords->jhoot
+Line 4: punctuation-> ;
+Line 5:Keywords->isharia
+Line 5: Identifier-> avg
+Line 5: punctuation-> ;
+Line 6:Keywords->lafz
+Line 6: Identifier-> letter
+Line 6: operator-> =
+Line 6: string-> 'A'
+Line 6: punctuation-> ;
+Line 9:Keywords->wikhao
+Line 9: punctuation-> (
+Line 9: string-> "Numbers: "
+Line 9: punctuation-> )
+Line 9: punctuation-> ;
+Line 10:Keywords->chakkar
+Line 10: punctuation-> (
+Line 10: Identifier-> i
+Line 10: operator-> =
+Line 10: Number-> 0
+Line 10: punctuation-> ;
+Line 10: Identifier-> i
+Line 10: operator-> <
+Line 10: Number-> 5
+Line 10: punctuation-> ;
+Line 10: Identifier-> i
+Line 10: operator-> +
+Line 10: operator-> +
+Line 10: punctuation-> )
+Line 10: punctuation-> {
+Line 11:Keywords->wikhao
+Line 11: punctuation-> (
+Line 11: string-> "%d "
+Line 11: punctuation-> ,
+Line 11: Identifier-> numbers
+Line 11: punctuation-> [
+Line 11: Identifier-> i
+Line 11: punctuation-> ]
+Line 11: punctuation-> )
+Line 11: punctuation-> ;
+Line 12:Keywords->wikhao
+Line 12: punctuation-> (
+Line 12: string-> "\n"
+Line 12: punctuation-> )
+Line 12: punctuation-> ;
+Line 12: punctuation-> }
+Line 14:Keywords->chakkar
+Line 14: punctuation-> (
+Line 14: Identifier-> i
+Line 14: operator-> =
+Line 14: Number-> 0
+Line 14: punctuation-> ;
+Line 14: Identifier-> i
+Line 14: operator-> <
+Line 14: Number-> 5
+Line 14: punctuation-> ;
+Line 14: Identifier-> i
+Line 14: operator-> +
+Line 14: operator-> +
+Line 14: punctuation-> )
+Line 14: punctuation-> {
+Line 15: Identifier-> sum
+Line 15: operator-> +=
+Line 15: Identifier-> num
+Line 15: punctuation-> [
+Line 15: Identifier-> i
+Line 15: punctuation-> ]
+Line 15: punctuation-> ;
+Line 16:Keywords->jay
+Line 16: punctuation-> (
+Line 16: Identifier-> num
+Line 16: punctuation-> [
+Line 16: Identifier-> i
+Line 16: punctuation-> ]
+Line 16: operator-> >
+Line 16: Identifier-> max
+Line 16: punctuation-> )
+Line 16: punctuation-> {
+Line 17: Identifier-> max
+Line 17: operator-> =
+Line 17: Identifier-> num
+Line 17: punctuation-> [
+Line 17: Identifier-> i
+Line 17: punctuation-> ]
+Line 17: punctuation-> ;
+Line 17: punctuation-> }
+Line 18:Keywords->nahito
+Line 18: punctuation-> {
+Line 19:Keywords->agaychalo
+Line 19: punctuation-> ;
+Line 19: punctuation-> }
+Line 20:Keywords->jay
+Line 20: punctuation-> (
+Line 20: Identifier-> num
+Line 20: punctuation-> [
+Line 20: Identifier-> i
+Line 20: punctuation-> ]
+Line 20: operator-> <
+Line 20: Identifier-> min
+Line 20: punctuation-> )
+Line 20: punctuation-> {
+Line 21: Identifier-> min
+Line 21: operator-> =
+Line 21: Identifier-> num
+Line 21: punctuation-> [
+Line 21: Identifier-> i
+Line 21: punctuation-> ]
+Line 21: punctuation-> ;
+Line 21: punctuation-> }
+Line 22:Keywords->jay
+Line 22: punctuation-> (
+Line 22: Identifier-> num
+Line 22: punctuation-> [
+Line 22: Identifier-> i
+Line 22: punctuation-> ]
+Line 22: operator-> >
+Line 22: Number-> 20
+Line 22: punctuation-> )
+Line 22: punctuation-> {
+Line 23:Keywords->jhanda
+Line 23: operator-> =
+Line 23:Keywords->sach
+Line 23: punctuation-> ;
+Line 23: punctuation-> }
+Line 24: punctuation-> }
+Line 26: Identifier-> average
+Line 26: operator-> =
+Line 26: Identifier-> sum
+Line 26: operator-> /
+Line 26: Number-> 5.0
+Line 26: punctuation-> ;
+Line 27:Keywords->wikhao
+Line 27: punctuation-> (
+Line 27: string-> "Sum=%d, Avg=%.2f, Max=%d, Min=%d\n"
+Line 27: punctuation-> ,
+Line 27: Identifier-> sum
+Line 27: punctuation-> ,
+Line 27: Identifier-> average
+Line 27: punctuation-> ,
+Line 27: Identifier-> max
+Line 27: punctuation-> ,
+Line 27: Identifier-> min
+Line 27: punctuation-> )
+Line 27: punctuation-> ;
+Line 29:Keywords->chakkar
+Line 29: punctuation-> (
+Line 29: Identifier-> i
+Line 29: operator-> =
+Line 29: Number-> 0
+Line 29: punctuation-> ;
+Line 29: Identifier-> i
+Line 29: operator-> <
+Line 29: Number-> 5
+Line 29: punctuation-> ;
+Line 29: Identifier-> i
+Line 29: operator-> +
+Line 29: operator-> +
+Line 29: punctuation-> )
+Line 29:Keywords->wikhao
+Line 29: punctuation-> (
+Line 29: string-> "%d*2=%d\n"
+Line 29: punctuation-> ,
+Line 29: Identifier-> num
+Line 29: punctuation-> [
+Line 29: Identifier-> i
+Line 29: punctuation-> ]
+Line 29: punctuation-> ,
+Line 29: Identifier-> num
+Line 29: punctuation-> [
+Line 29: Identifier-> i
+Line 29: punctuation-> ]
+Line 29: operator-> *
+Line 29: Number-> 2
+Line 29: punctuation-> )
+Line 29: punctuation-> ;
+Line 31: Identifier-> count
+Line 31: operator-> =
+Line 31: Number-> 0
+Line 31: punctuation-> ;
+Line 32:Keywords->jadontak
+Line 32: punctuation-> (
+Line 32: Identifier-> count
+Line 32: operator-> <
+Line 32: Number-> 5
+Line 32: punctuation-> )
+Line 32: punctuation-> {
+Line 33:Keywords->jay
+Line 33: punctuation-> (
+Line 33: Identifier-> numbers
+Line 33: punctuation-> [
+Line 33: Identifier-> count
+Line 33: punctuation-> ]
+Line 33: operator-> %
+Line 33: Number-> 10
+Line 33: operator-> ==
+Line 33: Number-> 0
+Line 33: punctuation-> )
+Line 33:Keywords->wikhao
+Line 33: punctuation-> (
+Line 33: string-> "%d divisible by 10\n"
+Line 33: punctuation-> ,
+Line 33: Identifier-> num
+Line 33: punctuation-> [
+Line 33: Identifier-> count
+Line 33: punctuation-> ]
+Line 33: punctuation-> )
+Line 33: punctuation-> ;
+Line 34: Identifier-> count
+Line 34: operator-> +
+Line 34: operator-> +
+Line 34: punctuation-> ;
+Line 35: punctuation-> }
+Line 37:Keywords->jadontak
+Line 37: punctuation-> (
+Line 37: Identifier-> count
+Line 37: operator-> <
+Line 37: Number-> 5
+Line 37: punctuation-> )
+Line 37: punctuation-> {
+Line 38: Identifier-> count
+Line 38: operator-> +
+Line 38: operator-> +
+Line 38: punctuation-> ;
+Line 39:Keywords->agaychalo
+Line 39: punctuation-> ;
+Line 40:Keywords->wikhao
+Line 40: punctuation-> (
+Line 40: string-> "Won't print\n"
+Line 40: punctuation-> )
+Line 40: punctuation-> ;
+Line 40: punctuation-> }
+Line 42:Keywords->jay
+Line 42: punctuation-> (
+Line 42: Identifier-> letter
+Line 42: operator-> ==
+Line 42: string-> 'A'
+Line 42: punctuation-> )
+Line 42:Keywords->wikhao
+Line 42: punctuation-> (
+Line 42: string-> "Letter is A\n"
+Line 42: punctuation-> )
+Line 42: punctuation-> ;
+Line 43:Keywords->nahito
+Line 43:Keywords->wikhao
+Line 43: punctuation-> (
+Line 43: string-> "Letter is not A\n"
+Line 43: punctuation-> )
+Line 43: punctuation-> ;
+Line 44:Keywords->jay
+Line 44: punctuation-> (
+Line 44:Keywords->jhanda
+Line 44: operator-> ==
+Line 44:Keywords->sach
+Line 44: punctuation-> )
+Line 44:Keywords->wikhao
+Line 44: punctuation-> (
+Line 44: string-> "Number >20 exists\n"
+Line 44: punctuation-> )
+Line 44: punctuation-> ;
+Line 45:Keywords->nahito
+Line 45:Keywords->wikhao
+Line 45: punctuation-> (
+Line 45: string-> "No number >20\n"
+Line 45: punctuation-> )
+Line 45: punctuation-> ;
+Line 47:Keywords->moro
+Line 47: Number-> 0
+Line 47: punctuation-> ;
+Line 48: punctuation-> }
